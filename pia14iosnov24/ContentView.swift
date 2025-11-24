@@ -16,7 +16,7 @@ struct ContentView: View {
     var body: some View {
         
         NavigationStack {
-            VStack {                
+            VStack {
                 NavigationLink {
                     Text("Hej")
                 } label: {
@@ -49,7 +49,16 @@ struct ContentView: View {
             .navigationDestination(isPresented: $showfancyview) {
                 Text("THIS IS FANCY VIEW")
             }
-            .navigationBarTitle("Hello")
+            .navigationTitle("List of people")
+            .toolbar {
+                Button("AAA") {
+                    
+                }
+                Button("BBB") {
+                    
+                }
+            }
+            //.navigationBarTitle("Hello")
 
             
         }

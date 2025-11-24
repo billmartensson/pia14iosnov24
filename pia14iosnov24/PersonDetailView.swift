@@ -22,9 +22,12 @@ struct PersonDetailView: View {
                 Text("Gå vidare")
             }
         }
+        .navigationTitle("Info about: \(personname)")
     }
 }
 
 #Preview {
-    PersonDetailView(personname: "Testnamn")
+    NavigationStack {
+        PersonDetailView(personname: "Testnamn")
+    }
 }
